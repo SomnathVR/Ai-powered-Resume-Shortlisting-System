@@ -1,0 +1,188 @@
+{
+  "role": {
+    "role_title": "Senior Backend Engineer - Fintech Platform",
+    "seniority_level": "senior",
+    "min_years_experience": 5.0,
+    "must_have_skills": [
+      "aws",
+      "distributed systems",
+      "python",
+      "sql"
+    ],
+    "nice_to_have_skills": [
+      "go",
+      "kubernetes",
+      "machine learning"
+    ]
+  },
+  "shortlist": [
+    {
+      "rank": 1,
+      "candidate_id": "C001",
+      "name": "Priya Nair",
+      "composite_score": 0.733,
+      "score_breakdown": {
+        "semantic_fit": 0.427,
+        "skill_coverage": 0.933,
+        "experience_relevance": 0.6,
+        "trajectory": 0.875,
+        "behavioral_signals": 0.778,
+        "risk_penalty": 0.0
+      },
+      "evidence": [
+        "Has must-have skill: aws",
+        "Has must-have skill: distributed systems",
+        "Has must-have skill: python",
+        "Has must-have skill: sql",
+        "Has nice-to-have skill: go",
+        "Has nice-to-have skill: kubernetes",
+        "8.0 years of relevant experience",
+        "1 internal promotion(s) \u2014 track record of growth",
+        "Stable tenure (~4.0 yrs/role)",
+        "Active GitHub in relevant stack (Python, Go), 310 stars",
+        "Recently active on GitHub (last 6 months)",
+        "Certifications: AWS Certified Solutions Architect"
+      ],
+      "concerns": [],
+      "justification": "Ranked on composite fit (0.73): Has must-have skill: aws; Has must-have skill: distributed systems."
+    },
+    {
+      "rank": 2,
+      "candidate_id": "C003",
+      "name": "Wei Zhang",
+      "composite_score": 0.719,
+      "score_breakdown": {
+        "semantic_fit": 0.265,
+        "skill_coverage": 0.933,
+        "experience_relevance": 0.6,
+        "trajectory": 1.0,
+        "behavioral_signals": 0.772,
+        "risk_penalty": 0.0
+      },
+      "evidence": [
+        "Has must-have skill: aws",
+        "Has must-have skill: distributed systems",
+        "Has must-have skill: python",
+        "Has must-have skill: sql",
+        "Has nice-to-have skill: go",
+        "Has nice-to-have skill: kubernetes",
+        "11.0 years of relevant experience",
+        "2 internal promotion(s) \u2014 track record of growth",
+        "Stable tenure (~3.7 yrs/role)",
+        "Active GitHub in relevant stack (Go, Python), 890 stars",
+        "Recently active on GitHub (last 6 months)",
+        "StackOverflow reputation: 4200",
+        "2 publication(s)/talk(s) \u2014 visible thought leadership"
+      ],
+      "concerns": [],
+      "justification": "Ranked on composite fit (0.72): Has must-have skill: aws; Has must-have skill: distributed systems."
+    },
+    {
+      "rank": 3,
+      "candidate_id": "C006",
+      "name": "Fatima Al-Sayed",
+      "composite_score": 0.668,
+      "score_breakdown": {
+        "semantic_fit": 0.418,
+        "skill_coverage": 0.667,
+        "experience_relevance": 0.6,
+        "trajectory": 0.875,
+        "behavioral_signals": 0.889,
+        "risk_penalty": 0.0
+      },
+      "evidence": [
+        "Has must-have skill: aws",
+        "Has must-have skill: python",
+        "Has must-have skill: sql",
+        "Has nice-to-have skill: kubernetes",
+        "9.0 years of relevant experience",
+        "1 internal promotion(s) \u2014 track record of growth",
+        "Stable tenure (~3.0 yrs/role)",
+        "Active GitHub in relevant stack (Python, Java), 120 stars",
+        "Recently active on GitHub (last 6 months)",
+        "Certifications: AWS Certified Solutions Architect, CKA"
+      ],
+      "concerns": [
+        "Missing must-have skill: distributed systems"
+      ],
+      "justification": "Ranked on composite fit (0.67): Has must-have skill: aws; Has must-have skill: python. Main watch-out: Missing must-have skill: distributed systems."
+    },
+    {
+      "rank": 4,
+      "candidate_id": "C004",
+      "name": "Ana Torres",
+      "composite_score": 0.573,
+      "score_breakdown": {
+        "semantic_fit": 0.305,
+        "skill_coverage": 0.667,
+        "experience_relevance": 0.6,
+        "trajectory": 0.75,
+        "behavioral_signals": 0.529,
+        "risk_penalty": 0.0
+      },
+      "evidence": [
+        "Has must-have skill: aws",
+        "Has must-have skill: python",
+        "Has must-have skill: sql",
+        "Has nice-to-have skill: machine learning",
+        "7.0 years of relevant experience",
+        "Stable tenure (~2.3 yrs/role)",
+        "Active GitHub in relevant stack (Python), 45 stars",
+        "Certifications: AWS Certified Developer"
+      ],
+      "concerns": [
+        "Missing must-have skill: distributed systems"
+      ],
+      "justification": "Ranked on composite fit (0.57): Has must-have skill: aws; Has must-have skill: python. Main watch-out: Missing must-have skill: distributed systems."
+    },
+    {
+      "rank": 5,
+      "candidate_id": "C005",
+      "name": "Marcus Chen",
+      "composite_score": 0.522,
+      "score_breakdown": {
+        "semantic_fit": 0.315,
+        "skill_coverage": 0.8,
+        "experience_relevance": 0.6,
+        "trajectory": 0.55,
+        "behavioral_signals": 0.11,
+        "risk_penalty": 0.0
+      },
+      "evidence": [
+        "Has must-have skill: aws",
+        "Has must-have skill: distributed systems",
+        "Has must-have skill: python",
+        "Has must-have skill: sql",
+        "5.0 years of relevant experience"
+      ],
+      "concerns": [],
+      "justification": "Ranked on composite fit (0.52): Has must-have skill: aws; Has must-have skill: distributed systems."
+    },
+    {
+      "rank": 6,
+      "candidate_id": "C007",
+      "name": "Tom Baker",
+      "composite_score": 0.504,
+      "score_breakdown": {
+        "semantic_fit": 0.156,
+        "skill_coverage": 0.6,
+        "experience_relevance": 0.6,
+        "trajectory": 0.875,
+        "behavioral_signals": 0.275,
+        "risk_penalty": 0.0
+      },
+      "evidence": [
+        "Has must-have skill: aws",
+        "Has must-have skill: python",
+        "Has must-have skill: sql",
+        "10.0 years of relevant experience",
+        "1 internal promotion(s) \u2014 track record of growth",
+        "Stable tenure (~5.0 yrs/role)"
+      ],
+      "concerns": [
+        "Missing must-have skill: distributed systems"
+      ],
+      "justification": "Ranked on composite fit (0.50): Has must-have skill: aws; Has must-have skill: python. Main watch-out: Missing must-have skill: distributed systems."
+    }
+  ]
+}
